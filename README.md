@@ -6,11 +6,14 @@ PLCの代わりに動く「練習用PLC」と、各章のプログラムが入�
 
 ## 書籍（Amazon）
 
+- 本書：[Kindle版](https://www.amazon.co.jp/dp/B0HSC1TSPD)・[ペーパーバック](https://www.amazon.co.jp/dp/B0HSCGKD9M)
+
 著者の他の本（製造業の技術書）：
 
-- [『図解で学ぶ PLCプログラミング入門』](https://www.amazon.co.jp/dp/B0HMPS4P4M)：ラダーの基本から搬送・位置決め・PID・通信・異常復帰まで
-- [『現場で使える製造業の画像検査自動化 第2版』](https://www.amazon.co.jp/dp/B0HJYJNHS6)：Python／OpenCVで、照明・判定・検証まで
-- [『ラズパイとPythonでつくる 製造業の画像検査』](https://www.amazon.co.jp/dp/B0HKSGDZF2)：カメラ接続からOK／NG判定、記録・運用まで
+- [『ラダー図で学ぶ PLCプログラミング入門』](https://www.amazon.co.jp/dp/B0HRRJFGCT)：ラダーの基本から搬送・位置決め・PID・通信・異常復帰まで
+- [『ラダー図 練習問題100』](https://www.amazon.co.jp/dp/B0HSKV1RNP)：自己保持からタイマ・カウンタ・順序制御まで、100問を手で解く
+- [『現場で使える製造業の画像検査自動化 全面改訂版』](https://www.amazon.co.jp/dp/B0HJYJNHS6)：Python／OpenCVで、照明・判定・検証まで
+- [『製造業のためのラズパイ画像処理入門』](https://www.amazon.co.jp/dp/B0DK5QL4WJ)：カメラ接続からOK／NG判定、記録・運用まで
 - [『Claude Codeでつくる 製造業の画像検査システム』](https://www.amazon.co.jp/dp/B0HKSG1LWF)：AIに書かせたコードを、テストと実測で確かめる
 - [『Pythonで始める 製造DXの実践』](https://www.amazon.co.jp/dp/B0HL5RK5H9)：現場データの収集・見える化から、管理図・異常検知まで
 
