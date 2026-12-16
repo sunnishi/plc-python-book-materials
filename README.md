@@ -19,11 +19,12 @@ PLCの代わりに動く「練習用PLC」と、各章のプログラムが入�
 
 ## 教材ZIPをダウンロードする
 
-**[教材ZIPをダウンロード（約50 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.0.0/plc_python_code.zip)**
+**[教材ZIPをダウンロード（約56 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.1.0/plc_python_code.zip)**
 
-- 最新の教材：v1.0.0（2026年11月20日）
+- 最新の教材は v1.1.0（2026年12月16日）です。
+- 第10章の集計例のCSVを追加し、記録の始めと終わりにまたがる停止時間を集計できるようにしました。練習用PLCでは完了信号の解除待ちと判定の矛盾を区別します。第13章に想定外の画像での確認例を追加し、第15章では書込みの応答も確認します。実習は練習用PLCで行ってください。
 - ファイル名：`plc_python_code.zip`
-- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.0.0)
+- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.1.0)
 
 ダウンロードにGitHubアカウントは不要です。配布ページの「Assets」から取得する場合は、`plc_python_code.zip`を選んでください。自動表示される「Source code (zip)」「Source code (tar.gz)」には、教材は入っていません。
 
@@ -52,7 +53,7 @@ Python 3.12以降で使ってください。制作時の環境はmacOSとPython 
 
 ## 正誤表
 
-現時点で、報告された誤りはありません。
+今回の修正点は[配布履歴](https://github.com/sunnishi/plc-python-book-materials/releases)で確認できます。
 
 ## 質問・不具合の報告
 
