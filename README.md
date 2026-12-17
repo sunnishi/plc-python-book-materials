@@ -4,13 +4,15 @@
 
 PLCの代わりに動く「練習用PLC」と、各章のプログラムが入っています。実機のPLCがなくても、PC1台でMCプロトコル（3Eフレーム）、Modbus TCP、OPC UAを試せます。
 
+> **旧版をお使いの方へ**　v1.1.0では、ネットワーク設定によっては別のPCから練習用PLCのOPC UAに接続できる可能性がありました。Ctrl+Cで停止し、自分の記録を残してから、[v1.2.0の教材ZIP](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.2.0/plc_python_code.zip)を新しいフォルダに展開してください。新版は3方式とも待受先を127.0.0.1に限定しました。
+
 ## 書籍（Amazon）
 
 - 本書：[Kindle版](https://www.amazon.co.jp/dp/B0HSC1TSPD)・[ペーパーバック](https://www.amazon.co.jp/dp/B0HSCGKD9M)
 
 著者の他の本（製造業の技術書）：
 
-- [『ラダー図で学ぶ PLCプログラミング入門』](https://www.amazon.co.jp/dp/B0HRRJFGCT)：ラダーの基本から搬送・位置決め・PID・通信・異常復帰まで
+- [『ラダー図で学ぶ PLCプログラミング入門』](https://www.amazon.co.jp/dp/B0HRRJFGCT)：自己保持・インターロック・タイマから順序制御・異常処理まで
 - [『ラダー図 練習問題100』](https://www.amazon.co.jp/dp/B0HSKV1RNP)：自己保持からタイマ・カウンタ・順序制御まで、100問を手で解く
 - [『現場で使える製造業の画像検査自動化 全面改訂版』](https://www.amazon.co.jp/dp/B0HJYJNHS6)：Python／OpenCVで、照明・判定・検証まで
 - [『製造業のためのラズパイ画像処理入門』](https://www.amazon.co.jp/dp/B0DK5QL4WJ)：カメラ接続からOK／NG判定、記録・運用まで
@@ -19,16 +21,16 @@ PLCの代わりに動く「練習用PLC」と、各章のプログラムが入�
 
 ## 教材ZIPをダウンロードする
 
-**[教材ZIPをダウンロード（約56 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.1.0/plc_python_code.zip)**
+**[教材ZIPをダウンロード（約62 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.2.0/plc_python_code.zip)**
 
-- 最新の教材は v1.1.0（2026年12月16日）です。
-- 第10章の集計例のCSVを追加し、記録の始めと終わりにまたがる停止時間を集計できるようにしました。練習用PLCでは完了信号の解除待ちと判定の矛盾を区別します。第13章に想定外の画像での確認例を追加し、第15章では書込みの応答も確認します。実習は練習用PLCで行ってください。
+- 最新の教材は v1.2.0です。
+- PC内の通信、CSVの連続性、複数の部品候補が写った画像の扱い、通信断時の表示、書込み応答の確認を見直しました。
 - ファイル名：`plc_python_code.zip`
-- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.1.0)
+- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.2.0)
 
 ダウンロードにGitHubアカウントは不要です。配布ページの「Assets」から取得する場合は、`plc_python_code.zip`を選んでください。自動表示される「Source code (zip)」「Source code (tar.gz)」には、教材は入っていません。
 
-ZIPを展開すると`code`フォルダーができます。書籍の第4章の手順で準備してから始めてください。
+ZIPを展開すると`code`フォルダーができます。書籍の第4章と同梱の README.md に沿って準備し、code フォルダで `python selfcheck.py` を実行してください。9項目の一致が目印です。
 
 ## 収録内容
 
@@ -47,7 +49,7 @@ ZIPを展開すると`code`フォルダーができます。書籍の第4章の�
 
 ## 実行環境と検証範囲
 
-Python 3.12以降で使ってください。制作時の環境はmacOSとPython 3.12、ライブラリの版は`requirements.txt`のとおりです。WindowsやLinuxでも動くように書いていますが、すべての環境では確かめていません。
+Python 3.12を推奨します。制作時の環境はmacOSとPython 3.12、ライブラリの版は`requirements.txt`のとおりです。WindowsやLinuxでも動くように書いていますが、すべての環境では確かめていません。
 
 練習用PLCは学習用の最小限の実装です。実機のPLC・実I/O・生産設備での動作は確かめていません。実機につなぐときは、書籍の「実機につなぐとき」の確かめ方に沿ってください。動いている設備のPLCに、確かめずに書き込まないでください。
 
