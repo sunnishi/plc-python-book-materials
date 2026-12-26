@@ -4,7 +4,7 @@
 
 PLCの代わりに動く「練習用PLC」と、各章のプログラムが入っています。実機のPLCがなくても、PC1台でMCプロトコル（3Eフレーム）、Modbus TCP、OPC UAを試せます。
 
-> **旧版をお使いの方へ**　v1.1.0では、ネットワーク設定によっては別のPCから練習用PLCのOPC UAに接続できる可能性がありました。Ctrl+Cで停止し、自分の記録を残してから、[v1.3.0の教材ZIP](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.3.0/plc_python_code.zip)を新しいフォルダに展開してください。新版は3方式とも待受先を127.0.0.1に限定しました。
+> **旧版をお使いの方へ**　v1.1.0では、ネットワーク設定によっては別のPCから練習用PLCのOPC UAに接続できる可能性がありました。Ctrl+Cで停止し、自分の記録を残してから、[v1.4.0の教材ZIP](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.4.0/plc_python_code.zip)を新しいフォルダに展開してください。新版は3方式とも待受先を127.0.0.1に限定しました。
 
 ## 書籍（Amazon）
 
@@ -21,12 +21,12 @@ PLCの代わりに動く「練習用PLC」と、各章のプログラムが入�
 
 ## 教材ZIPをダウンロードする
 
-**[教材ZIPをダウンロード（約63 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.3.0/plc_python_code.zip)**
+**[教材ZIPをダウンロード（約63 KB）](https://github.com/sunnishi/plc-python-book-materials/releases/download/v1.4.0/plc_python_code.zip)**
 
-- 最新の教材は v1.3.0です。
-- 符号付きで届いた値から32ビットの数・小数・文字列へ直す処理を修正し、通信が切れても記録を続ける`ch11/robust_collect.py`を追加しました。
+- 最新の教材は v1.4.0です。
+- 各プログラムの先頭にある実行例を、codeフォルダからそのまま入力できる形にそろえました。集計できない記録のときと、ポートが使われていて練習用PLCを起動できないときは、理由を画面に表示します。
 - ファイル名：`plc_python_code.zip`
-- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.3.0)
+- [この版の配布ページ](https://github.com/sunnishi/plc-python-book-materials/releases/tag/v1.4.0)
 
 ダウンロードにGitHubアカウントは不要です。配布ページの「Assets」から取得する場合は、`plc_python_code.zip`を選んでください。自動表示される「Source code (zip)」「Source code (tar.gz)」には、教材は入っていません。
 
